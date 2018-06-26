@@ -11,7 +11,7 @@ Linux example:
 ```
 wget https://raw.githubusercontent.com/mozilla/build-tooltool/master/tooltool.py
 python tooltool.py add --visibility public grcov-linux-x86_64.tar.bz2
-python tooltool.py upload --authentication-file=~/.tooltool-token --message "Bug BUG_NUMBER: grcov $(git describe --abbrev=0 --tags) for Linux."
+python tooltool.py upload --authentication-file=~/.tooltool-token --message "Bug BUG_NUMBER - grcov $(git describe --abbrev=0 --tags) for Linux."
 ```
 
 This will generate a manifest.tt file in the current working directory.
